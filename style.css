@@ -1,0 +1,201 @@
+/* part one  */
+body{margin: 0px; padding: 0px;}
+header{ background: linear-gradient(#0f1113cf ,#020a09c0  ,#00000086),url(./IMG-20251030-WA0032.jpg);
+    background-size:cover;
+    height: 450px;
+    background-repeat: no-repeat;}
+
+.a{display: flex;}
+
+img{ height: 70px;
+    display: flex;
+    margin-left: 100px;}
+
+nav{color: rgb(255, 255, 255);
+    display: flex; 
+    justify-content: end;  
+    margin-left: 676px;
+    margin-right: 50px;}
+
+nav ul:hover {color: blue;}
+.b{text-align: center;
+    margin-top: 90px;}
+
+.b button{ border-radius: 9px;
+    padding : 6px;
+    background-color: rgba(0, 0, 0, 0);
+    color: #ada6a6;
+    border-color: rgb(153, 157, 160);}
+
+.b button:hover{background-color:rgb(0, 0, 0) ;
+    color: #ffffff; 
+    border-color: rgb(255, 255, 255);}
+
+.b p{color: rgb(196, 188, 188);}
+
+.c{display: flex; 
+    gap: 9px;
+    justify-content: center;
+    color: rgb(255, 255, 255);}
+
+
+#d{color: rgb(255, 238, 81);}
+
+/* part two */
+
+.e{width: 98%;
+    margin-top: 150px;
+    padding: 10px;}
+
+.f{text-align: center;
+    color: #000;}
+
+.f p{color: rgb(67, 67, 70);}
+
+.g{ height: 200px;
+    color: rgb(180, 174, 174);
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-between; } 
+
+.g img{width: 350px;
+    height: 300px;
+    margin-right: 50px;}
+
+.h{margin-left: 350px;
+    margin-bottom: 900px;
+    margin-bottom: 10px;}
+
+.i button{background-color: rgb(0, 0, 0);
+    color: rgb(163, 153, 153);
+    padding: 7px;
+    border-radius: 9px;
+    border-color: #d8d6e9;}
+
+.i button:hover{background-color: rgb(255, 255, 255);
+    color: #000;
+    border-color: #000000;}
+
+/*  part there */ 
+
+.wow{margin-top: 530px;
+    background-color: rgb(6, 6, 46);}
+
+.allaa{background-color: black; }
+
+.allthere{background-color: rgb(33, 25, 59);
+    width: 90%;
+    height: 500px;
+    margin-left: 70px;}
+
+.k h1{color: rgb(224, 224, 53);}
+
+.k{text-align: center;
+    color: aliceblue;}
+
+.l{width: 350px;
+    color: rgb(255, 255, 255);
+    text-align: center;}
+
+.l img{border-radius: 50%;
+    margin-top: 10px;
+    width: 200px; height: 200px;}
+
+.m{display: flex; justify-content: center;
+    font-size: larger;
+    gap: 5PX;}
+
+#m{color: yellow;}
+
+.j{display: flex;
+    gap: 10px;
+    justify-content: space-around;}
+
+/* part four  */
+
+.n {text-align: center;}
+
+.oneorder h4{color: rgb(248, 190, 0) ;
+    margin-right: 50px;}
+
+.frist{display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;}
+
+.oneorder {width: 50%; 
+    display: flex;
+    gap: 5PX;} 
+
+.oneorder img{border-radius: 50%;
+    width: 40px;}
+
+.oneorder hr{width: 450px;
+     border: 1px dashed #000;} 
+
+#uu{width: 110px;
+    height: 110px;
+    margin-top: 30px;
+    margin-left: 60PX;}
+
+.allorder{display: flex;
+    flex-wrap: wrap;}
+
+.o {margin-left: 45%;
+    margin-top: 90px;}
+
+.o P {color: #ffffff; 
+    text-align:center;
+    background-color: rgb(200, 155, 10);
+    width: 236px; 
+    height: 20px;
+    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;}
+
+.o :hover{background-color: #000;
+    color: #ffffff; } 
+
+     /* part five  */
+
+.p{background-image: url(./صورة\ واتساب\ بتاريخ\ 1447-05-08\ في\ 11.20.16_8d86cd4e.jpg);
+         display: flex;
+    justify-content: space-around; color: #ffffff;}
+.q {margin-left: 20px; margin-top: 9px;}
+
+.q img { margin-left: 10px; }
+
+.allr{background-image: url(./صورةوساب\ بتاريخ\ 1447-05-08\ في\ 11.20.14_dd6eb21a.jpg);
+      color: rgb(255, 255, 255);
+      height: 440px; padding: 30px;}
+     .r {margin-top: 0px; text-align: center; padding-bottom: 20px;}
+
+/* .r h1{text-align: center;margin-top:0px; } */
+
+.s{width: 90%;
+        display: flex;
+/* margin-top: 30px; */
+        flex-wrap: wrap;
+     gap: 20px 20px;
+     margin-left: 90px}
+    .s img {width: 260px;
+     height: 160px;
+     border-radius: 10px 
+    	}
+.u { margin-left: 100px; width: 50%;}
+.u ul { margin-left: -30px;}
+.img {display: flex;
+    padding: 0%;
+    margin: 0%;
+    gap: 0px;
+     margin-left: -80px;
+     justify-self: flex-start;}
+.img img { border-radius: 50%; width: 40px; height: 40px; }
+
+.t {display: flex; justify-content: space-between;}
+.v {margin-top: 100px; } 
+.v input {width: 489px; height: 30px; margin-top: 20PX; border: none;  background-color: #acafb17c;}
+.v button {background-color: rgb(200, 155, 10); padding: 10px; border-radius: 15px; color: #d8d6e9; margin-top: 10px;}
+
+
+
